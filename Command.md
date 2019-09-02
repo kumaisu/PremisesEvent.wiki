@@ -1,11 +1,13 @@
 コマンド説明  
   
-一般プレイヤーコマンド
-toplist  
-premises join  
+一般プレイヤーコマンド  
+|COMMAND|Description|  
+---|---  
+|premises join|イベント参加|  
 premises status [PlayerName]  
 premises get [Item Material]  
 premises update  
+premises toplist
   
 管理者用コマンド
 psattus  
